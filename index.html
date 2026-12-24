@@ -1,81 +1,150 @@
 <!DOCTYPE html>
-<html lang="fr" dir="ltr">
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101b3a">
-<meta name="description" content="IDEA STUDIO — des applications utiles, créatives et accessibles.">
-<title>IDEA STUDIO — Digital ideas, real impact</title>
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="IDEA STUDIO — Des applications utiles, créatives et accessibles.">
+<title>IDEA STUDIO — Applications</title>
 <style>
-:root{--navy:#101b3a;--blue:#3159d9;--violet:#7655e8;--ink:#18223d;--muted:#69738d;--bg:#f6f8fc;--line:#e7ebf4;--white:#fff;--shadow:0 18px 55px rgba(22,39,82,.10)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}button,select{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(225,231,243,.8)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px;color:var(--navy);font-size:19px}.brand-mark{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--violet));display:grid;place-items:center;color:white;font-size:19px;box-shadow:0 7px 18px #3159d944}.navlinks{display:flex;align-items:center;gap:27px;color:#59647e;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--blue)}.navright{display:flex;align-items:center;gap:12px}.lang{border:1px solid var(--line);background:white;border-radius:10px;padding:9px 10px;color:var(--navy);font-weight:700}.contact-btn,.primary{background:var(--blue);color:white;padding:12px 18px;border-radius:12px;font-weight:750;border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 8px 18px #3159d933}.contact-btn:hover,.primary:hover{transform:translateY(-2px);background:#244ac5}
-.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#101b3a 0%,#172b59 55%,#34317c 100%);color:white;padding:94px 0 88px}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}.hero:before{width:440px;height:440px;right:-100px;top:-220px;background:radial-gradient(circle,#7966f866,transparent 68%)}.hero:after{width:340px;height:340px;left:-170px;bottom:-240px;background:radial-gradient(circle,#3687ff55,transparent 70%)}.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#c7d5ff;background:#ffffff12;border:1px solid #ffffff20;border-radius:30px;padding:8px 13px;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-2.4px;margin:22px 0 18px;max-width:680px}.hero h1 span{background:linear-gradient(90deg,#9eb8ff,#c8a9ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:17px;line-height:1.75;color:#c7d0e8;max-width:560px;margin:0 0 30px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.secondary{border:1px solid #ffffff44;color:white;padding:12px 18px;border-radius:12px;font-weight:750}.secondary:hover{background:#ffffff12}.visual{min-height:330px;position:relative;display:grid;place-items:center}.orb{width:270px;height:270px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#a9baff 0,#6d75ed 27%,#383c9b 62%,#1c2d62 100%);box-shadow:0 25px 90px #5365e855,inset -20px -24px 50px #101b3a88;display:grid;place-items:center;position:relative}.orb:before{content:"";position:absolute;inset:-20px;border:1px solid #ffffff25;border-radius:50%}.orb strong{font-size:75px;letter-spacing:-7px;color:white;text-shadow:0 10px 25px #101b3a66}.float-card{position:absolute;background:#ffffffed;color:var(--navy);padding:13px 16px;border-radius:15px;box-shadow:0 14px 35px #050e2d44;font-size:13px;font-weight:800}.float-card small{display:block;color:#7b849c;font-size:10px;margin-top:3px}.fc1{top:32px;right:0}.fc2{bottom:30px;left:0}.fc3{right:4px;bottom:10px;background:#dff9ef;color:#167a5b}
-.section{padding:82px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;font-weight:850;color:var(--blue)}h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.2px;margin:12px 0;color:var(--navy)}.section-head p{color:var(--muted);line-height:1.7;margin:0}.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.app-card{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;box-shadow:0 8px 30px #152b5b08;transition:.25s;display:flex;flex-direction:column;min-height:320px}.app-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d5ddf5}.app-icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:29px;margin-bottom:22px}.math{background:#f0eaff}.engineering{background:#e8f1ff}.kids{background:#fff1e6}.app-card .tag{font-size:11px;font-weight:850;letter-spacing:1px;text-transform:uppercase;color:var(--blue)}.app-card h3{font-size:23px;margin:8px 0;color:var(--navy)}.app-card p{color:var(--muted);line-height:1.65;font-size:14px;margin:0 0 22px}.app-card .more{margin-top:auto;color:var(--blue);font-size:14px;font-weight:850}.app-card .more.disabled{color:#9aa3b7;cursor:default}
-.about{background:white;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:55px;align-items:center}.about-panel{border-radius:24px;background:linear-gradient(145deg,#eaf0ff,#f4edff);padding:35px;min-height:270px;display:flex;flex-direction:column;justify-content:space-between}.about-panel .big{font-size:56px}.about-panel strong{font-size:25px;color:var(--navy)}.about-copy p{color:var(--muted);line-height:1.8}.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.values span{background:#f1f4fb;color:#46516d;border-radius:30px;padding:9px 13px;font-size:12px;font-weight:750}
-.cta{padding:65px 0}.cta-box{background:linear-gradient(120deg,#203b83,#5140a5);border-radius:25px;padding:42px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px;box-shadow:0 18px 45px #263c8b25}.cta-box h2{color:white;margin:0 0 8px;font-size:30px}.cta-box p{color:#d6dcf5;margin:0;line-height:1.6}.cta-box a{background:white;color:#253d8a;padding:13px 18px;border-radius:12px;font-weight:850;white-space:nowrap}
-footer{background:#101b3a;color:#c3cbe0;padding:28px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px}.foot strong{color:white}.foot a{color:#dce4ff}
-[dir="rtl"] body{text-align:right}[dir="rtl"] .hero-inner,[dir="rtl"] .about-grid{direction:rtl}[dir="rtl"] .navlinks{direction:rtl}
-@media(max-width:800px){.navlinks{display:none}.hero{padding:68px 0}.hero-inner{grid-template-columns:1fr;gap:20px}.visual{min-height:280px}.orb{width:220px;height:220px}.orb strong{font-size:62px}.apps{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:28px}.cta-box{align-items:flex-start;flex-direction:column}}
-@media(max-width:540px){.wrap{width:min(100% - 30px,1120px)}.nav{height:66px}.contact-btn{padding:10px 12px;font-size:12px}.hero h1{letter-spacing:-1.5px}.hero p{font-size:15px}.apps{grid-template-columns:1fr}.app-card{min-height:270px}.section{padding:60px 0}.cta-box{padding:28px}.foot{align-items:flex-start;flex-direction:column}}
+:root{--bg:#080d1b;--panel:#111a30;--panel2:#17233d;--text:#f5f7ff;--muted:#aab6d0;--blue:#64b5ff;--violet:#9b8cff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 15% 0%,rgba(65,115,220,.2),transparent 35%),radial-gradient(ellipse at 90% 20%,rgba(139,92,246,.16),transparent 30%),var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.12em}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#48a8ff,#8b6cff);display:grid;place-items:center;font-weight:900;color:white;box-shadow:0 8px 28px #397fe955}
+nav{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.94rem}
+nav a:hover{color:white}
+.lang{background:#18233b;color:white;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+.hero{padding:82px 0 64px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff20;background:#ffffff08;padding:7px 13px;border-radius:99px;color:#c6d7f4;font-size:.82rem}
+.dot{width:7px;height:7px;border-radius:50%;background:#6ee7b7;box-shadow:0 0 12px #6ee7b7}
+h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.04;letter-spacing:-.055em;margin:22px 0 18px}
+.gradient{background:linear-gradient(90deg,#76c5ff,#a99aff 60%,#e3a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:1.12rem}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:12px 19px;border-radius:12px;font-weight:750;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:linear-gradient(100deg,#398fe8,#7966e8);border:0;box-shadow:0 10px 28px #477be744}
+.btn.secondary{background:#ffffff08;color:#e7edff}
+.btn:hover{transform:translateY(-2px)}
+section{padding:52px 0}
+.section-head{text-align:center;margin-bottom:28px}
+.kicker{color:#8fcaff;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0}
+.section-head p{color:var(--muted);margin:0}
+.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;overflow:hidden;background:linear-gradient(160deg,#172541,#10182b 75%);border:1px solid var(--line);border-radius:22px;padding:25px;display:flex;flex-direction:column;min-height:320px;box-shadow:0 18px 45px #0003}
+.card:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;right:-90px;top:-90px;background:var(--glow);filter:blur(3px);opacity:.22}
+.app-icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem;background:var(--iconbg);border:1px solid #ffffff20;margin-bottom:19px}
+.card h3{font-size:1.35rem;margin:0 0 8px}
+.card p{color:var(--muted);margin:0 0 22px;flex:1}
+.tag{display:inline-block;width:max-content;font-size:.72rem;color:#c7d8f5;background:#ffffff0c;border:1px solid var(--line);padding:5px 9px;border-radius:99px;margin-bottom:12px}
+.card .btn{width:100%;margin-top:auto}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.about-box,.contact-box{background:#111a2d;border:1px solid var(--line);border-radius:22px;padding:28px}
+.about-box p,.contact-box p{color:var(--muted)}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.point{padding:13px;border-radius:13px;background:#ffffff08;color:#dce6fa;font-size:.9rem}
+.contact-box{text-align:center;background:linear-gradient(135deg,#182b49,#211b42)}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#8997b3;text-align:center;font-size:.85rem}
+@media(max-width:850px){.apps{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}}
+@media(max-width:580px){header{align-items:flex-start;gap:14px;flex-wrap:wrap}nav{width:100%;justify-content:space-between;gap:10px;font-size:.85rem}.hero{padding:62px 0 45px}.apps{grid-template-columns:1fr}.card{min-height:275px}.points{grid-template-columns:1fr 1fr}}
+[dir="rtl"]{text-align:right}
+[dir="rtl"] .brand{letter-spacing:0}
+[dir="rtl"] .hero,[dir="rtl"] .section-head,[dir="rtl"] .contact-box{text-align:center}
+[dir="rtl"] nav{direction:rtl}
 </style>
 </head>
 <body>
+<div class="wrap">
 <header>
- <div class="wrap nav">
-  <a class="brand" href="#home"><span class="brand-mark">✦</span> IDEA STUDIO</a>
-  <nav class="navlinks"><a href="#home" data-i="home">Accueil</a><a href="#apps" data-i="apps">Applications</a><a href="#about" data-i="about">À propos</a></nav>
-  <div class="navright">
-   <select class="lang" id="lang" aria-label="Language"><option value="fr">FR</option><option value="en">EN</option><option value="ar">AR</option></select>
-   <a class="contact-btn" href="mailto:contact@ideastudio.example" data-i="contact">Contact</a>
-  </div>
- </div>
+  <a class="brand" href="#"><span class="logo">I</span><span>IDEA STUDIO</span></a>
+  <nav>
+    <a href="#apps" data-i18n="navApps">Applications</a>
+    <a href="#about" data-i18n="navAbout">À propos</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <select class="lang" id="language" aria-label="Language">
+      <option value="fr">FR</option><option value="en">EN</option><option value="ar">AR</option>
+    </select>
+  </nav>
 </header>
+
 <main>
-<section class="hero" id="home">
- <div class="wrap hero-inner">
-  <div>
-   <div class="eyebrow">✦ <span data-i="eyebrow">Créativité · Technologie · Impact</span></div>
-   <h1 data-html="heroTitle">Des idées qui deviennent<br><span>des expériences utiles.</span></h1>
-   <p data-i="heroText">Bienvenue chez IDEA STUDIO. Nous imaginons des applications pratiques et accessibles pour apprendre, créer et résoudre des défis du quotidien.</p>
-   <div class="hero-actions"><a class="primary" href="#apps" data-i="discover">Découvrir les applications ↗</a><a class="secondary" href="#about" data-i="studio">Explorer le studio</a></div>
+<section class="hero">
+  <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">Créativité · Technologie · Simplicité</span></div>
+  <h1>Bienvenue chez<br><span class="gradient">IDEA STUDIO</span></h1>
+  <p data-i18n="heroText">Un univers d’applications conçues pour apprendre, créer et simplifier le quotidien. Découvrez nos outils et explorez leurs fonctionnalités.</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="#apps" data-i18n="discover">Découvrir les applications ↗</a>
+    <a class="btn secondary" href="#about" data-i18n="knowMore">En savoir plus</a>
   </div>
-  <div class="visual" aria-label="IDEA STUDIO graphic">
-   <div class="orb"><strong>IDEA</strong></div>
-   <div class="float-card fc1">✦ Design intelligent<small>Simple · Clair · Efficace</small></div>
-   <div class="float-card fc2">◈ Des outils pour tous<small>Éducation & expertise</small></div>
-   <div class="float-card fc3">● En évolution</div>
-  </div>
- </div>
 </section>
-<section class="section" id="apps">
- <div class="wrap">
-  <div class="section-head"><div class="kicker" data-i="kicker">Notre univers</div><h2 data-i="appsTitle">Des applications pensées pour vous</h2><p data-i="appsText">Découvrez les projets IDEA : des outils numériques conçus avec une attention particulière à l'utilité, à la simplicité et à l'expérience utilisateur.</p></div>
+
+<section id="apps">
+  <div class="section-head">
+    <div class="kicker" data-i18n="kicker">Notre collection</div>
+    <h2 data-i18n="appsTitle">Nos applications</h2>
+    <p data-i18n="appsSub">Des solutions pensées pour différents besoins.</p>
+  </div>
   <div class="apps">
-   <article class="app-card"><div class="app-icon math">🧮</div><div class="tag" data-i="education">Éducation</div><h3>IDEA-MCA</h3><p data-i="mcaText">Une application ludique pour apprendre les mathématiques, s'entraîner au calcul et progresser à son rythme.</p><a class="more" href="https://nassimmayes18-code.github.io/IDEA-MCA-/" target="_blank" rel="noopener" data-i="openApp">Ouvrir l'application ↗</a></article>
-   <article class="app-card"><div class="app-icon engineering">📐</div><div class="tag" data-i="engineering">Génie civil</div><h3>IDEA SECTION</h3><p data-i="sectionText">Un outil d'aide au prédimensionnement et à l'estimation des sections et armatures pour les professionnels du génie civil.</p><a class="more disabled" href="#contact" data-i="coming">Lien à ajouter prochainement</a></article>
-   <article class="app-card"><div class="app-icon kids">🌈</div><div class="tag" data-i="languages">Apprentissage</div><h3>Kitty Kids</h3><p data-i="kittyText">Une expérience colorée et interactive pour accompagner les enfants dans l'apprentissage des langues.</p><a class="more disabled" href="#contact" data-i="coming">Lien à ajouter prochainement</a></article>
+    <article class="card" style="--glow:#8b6cff;--iconbg:#5b45a933">
+      <div class="app-icon">🧮</div><span class="tag" data-i18n="tagKids">Éducation · 3–12 ans</span>
+      <h3>IDEA-MCA</h3>
+      <p data-i18n="mcaDesc">Une application ludique pour apprendre et pratiquer les mathématiques avec des exercices et des jeux adaptés aux enfants.</p>
+      <a class="btn primary" href="https://nassimmayes18-code.github.io/IDEA-MCA-/" target="_blank" rel="noopener" data-i18n="openApp">Ouvrir l’application ↗</a>
+    </article>
+    <article class="card" style="--glow:#45b7ff;--iconbg:#2477aa33">
+      <div class="app-icon">📐</div><span class="tag" data-i18n="tagEngineering">Génie civil</span>
+      <h3>IDEA SECTION</h3>
+      <p data-i18n="sectionDesc">Un outil d’aide au calcul et au choix indicatif des sections et armatures en béton armé.</p>
+      <a class="btn primary" href="https://nassimmayes18-code.github.io/IDEA-SECTION/" target="_blank" rel="noopener" data-i18n="openApp">Ouvrir l’application ↗</a>
+    </article>
+    <article class="card" style="--glow:#ff9ecb;--iconbg:#b94d8833">
+      <div class="app-icon">🐱</div><span class="tag" data-i18n="tagLanguages">Langues · Enfants</span>
+      <h3>Kitty Kids</h3>
+      <p data-i18n="kittyDesc">Une application colorée pour accompagner les enfants dans la découverte et l’apprentissage des langues.</p>
+      <a class="btn primary" href="https://nassimmayes18-code.github.io/Kittykids/" target="_blank" rel="noopener" data-i18n="openApp">Ouvrir l’application ↗</a>
+    </article>
   </div>
- </div>
 </section>
-<section class="section about" id="about">
- <div class="wrap about-grid">
-  <div class="about-panel"><div class="big">✦</div><strong>IDEA STUDIO</strong><span style="color:#69738d;font-size:13px;font-weight:700">Digital ideas, real impact.</span></div>
-  <div class="about-copy"><div class="kicker" data-i="aboutKicker">À propos</div><h2 data-i="aboutTitle">L'innovation commence par une idée.</h2><p data-i="aboutText">IDEA STUDIO rassemble des projets numériques qui transforment des besoins concrets en expériences simples et accessibles. Notre ambition : créer des outils utiles, soignés et évolutifs, pour les familles, les apprenants et les professionnels.</p><div class="values"><span data-i="v1">Utile</span><span data-i="v2">Accessible</span><span data-i="v3">Créatif</span><span data-i="v4">En évolution</span></div></div>
- </div>
+
+<section id="about">
+  <div class="about">
+    <div class="about-box">
+      <div class="kicker" data-i18n="aboutKicker">L’esprit IDEA</div>
+      <h2 data-i18n="aboutTitle">Des idées qui deviennent des outils.</h2>
+      <p data-i18n="aboutText">IDEA STUDIO rassemble des applications pratiques et accessibles, développées avec une attention particulière à l’utilité, à la simplicité et à l’expérience utilisateur.</p>
+      <div class="points">
+        <div class="point">✦ <span data-i18n="point1">Simples à utiliser</span></div>
+        <div class="point">✦ <span data-i18n="point2">Pensées pour le quotidien</span></div>
+        <div class="point">✦ <span data-i18n="point3">Accessibles sur mobile</span></div>
+        <div class="point">✦ <span data-i18n="point4">En évolution continue</span></div>
+      </div>
+    </div>
+    <div class="contact-box" id="contact">
+      <div class="app-icon" style="margin:0 auto 16px">✉️</div>
+      <h2 data-i18n="contactTitle">Restons en contact</h2>
+      <p data-i18n="contactText">Une question ou une suggestion ? Contactez IDEA STUDIO par e-mail.</p>
+      <a class="btn secondary" href="mailto:contact@ideastudio.example" data-i18n="emailUs">Nous contacter</a>
+      <p style="font-size:.75rem;margin-top:14px" data-i18n="emailNote">Adresse e-mail à personnaliser avant publication.</p>
+    </div>
+  </div>
 </section>
-<section class="cta" id="contact"><div class="wrap cta-box"><div><h2 data-i="ctaTitle">Une question ou une idée ?</h2><p data-i="ctaText">Contactez IDEA STUDIO pour en savoir plus sur nos applications et nos projets.</p></div><a href="mailto:contact@ideastudio.example" data-i="write">Nous écrire ↗</a></div></section>
 </main>
-<footer><div class="wrap foot"><div><strong>✦ IDEA STUDIO</strong> <span data-i="rights">— Tous droits réservés.</span></div><div>Digital ideas, real impact.</div></div></footer>
+<footer>© <span id="year"></span> IDEA STUDIO · <span data-i18n="rights">Tous droits réservés.</span></footer>
+</div>
 <script>
-const words={
-fr:{home:"Accueil",apps:"Applications",about:"À propos",contact:"Contact",eyebrow:"Créativité · Technologie · Impact",heroTitle:'Des idées qui deviennent<br><span>des expériences utiles.</span>',heroText:"Bienvenue chez IDEA STUDIO. Nous imaginons des applications pratiques et accessibles pour apprendre, créer et résoudre des défis du quotidien.",discover:"Découvrir les applications ↗",studio:"Explorer le studio",kicker:"Notre univers",appsTitle:"Des applications pensées pour vous",appsText:"Découvrez les projets IDEA : des outils numériques conçus avec une attention particulière à l'utilité, à la simplicité et à l'expérience utilisateur.",education:"Éducation",mcaText:"Une application ludique pour apprendre les mathématiques, s'entraîner au calcul et progresser à son rythme.",openApp:"Ouvrir l'application ↗",engineering:"Génie civil",sectionText:"Un outil d'aide au prédimensionnement et à l'estimation des sections et armatures pour les professionnels du génie civil.",coming:"Lien à ajouter prochainement",languages:"Apprentissage",kittyText:"Une expérience colorée et interactive pour accompagner les enfants dans l'apprentissage des langues.",aboutKicker:"À propos",aboutTitle:"L'innovation commence par une idée.",aboutText:"IDEA STUDIO rassemble des projets numériques qui transforment des besoins concrets en expériences simples et accessibles. Notre ambition : créer des outils utiles, soignés et évolutifs, pour les familles, les apprenants et les professionnels.",v1:"Utile",v2:"Accessible",v3:"Créatif",v4:"En évolution",ctaTitle:"Une question ou une idée ?",ctaText:"Contactez IDEA STUDIO pour en savoir plus sur nos applications et nos projets.",write:"Nous écrire ↗",rights:"— Tous droits réservés."},
-en:{home:"Home",apps:"Apps",about:"About",contact:"Contact",eyebrow:"Creativity · Technology · Impact",heroTitle:'Ideas that become<br><span>useful experiences.</span>',heroText:"Welcome to IDEA STUDIO. We create practical, accessible applications to help people learn, build and solve everyday challenges.",discover:"Explore our apps ↗",studio:"Discover the studio",kicker:"Our world",appsTitle:"Applications designed for you",appsText:"Discover IDEA projects: digital tools built around usefulness, simplicity and a thoughtful user experience.",education:"Education",mcaText:"A playful app to learn mathematics, practise calculations and progress at your own pace.",openApp:"Open application ↗",engineering:"Civil engineering",sectionText:"An engineering support tool for preliminary sizing and reinforcement estimation for civil engineering professionals.",coming:"Link coming soon",languages:"Learning",kittyText:"A colorful, interactive experience that helps children learn languages.",aboutKicker:"About us",aboutTitle:"Innovation starts with an idea.",aboutText:"IDEA STUDIO brings together digital projects that turn real needs into simple, accessible experiences. Our ambition is to create useful, polished and evolving tools for families, learners and professionals.",v1:"Useful",v2:"Accessible",v3:"Creative",v4:"Evolving",ctaTitle:"Have a question or an idea?",ctaText:"Contact IDEA STUDIO to learn more about our applications and projects.",write:"Get in touch ↗",rights:"— All rights reserved."},
-ar:{home:"الرئيسية",apps:"التطبيقات",about:"من نحن",contact:"اتصل بنا",eyebrow:"الإبداع · التكنولوجيا · التأثير",heroTitle:'أفكار تتحول إلى<br><span>تجارب مفيدة.</span>',heroText:"مرحباً بكم في IDEA STUDIO. نصمم تطبيقات عملية وسهلة الاستخدام للتعلم والإبداع وحل تحديات الحياة اليومية.",discover:"اكتشف التطبيقات ↗",studio:"اكتشف الاستوديو",kicker:"عالمنا",appsTitle:"تطبيقات صُممت من أجلك",appsText:"اكتشف مشاريع IDEA: أدوات رقمية تجمع بين الفائدة والبساطة وتجربة استخدام مميزة.",education:"التعليم",mcaText:"تطبيق ممتع لتعلم الرياضيات والتدرب على الحساب والتقدم حسب الوتيرة الخاصة بكل متعلم.",openApp:"افتح التطبيق ↗",engineering:"الهندسة المدنية",sectionText:"أداة مساعدة للتقدير الأولي للمقاطع والتسليح لمتخصصي الهندسة المدنية.",coming:"سيضاف الرابط قريباً",languages:"التعلم",kittyText:"تجربة تفاعلية ملونة تساعد الأطفال على تعلم اللغات.",aboutKicker:"من نحن",aboutTitle:"الابتكار يبدأ بفكرة.",aboutText:"يجمع IDEA STUDIO مشاريع رقمية تحول الاحتياجات الحقيقية إلى تجارب بسيطة وسهلة الوصول. طموحنا هو إنشاء أدوات مفيدة ومتقنة ومتطورة للعائلات والمتعلمين والمهنيين.",v1:"مفيد",v2:"سهل الوصول",v3:"إبداعي",v4:"متطور",ctaTitle:"لديك سؤال أو فكرة؟",ctaText:"تواصل مع IDEA STUDIO لمعرفة المزيد عن تطبيقاتنا ومشاريعنا.",write:"راسلنا ↗",rights:"— جميع الحقوق محفوظة."}
+const translations={
+fr:{navApps:"Applications",navAbout:"À propos",navContact:"Contact",eyebrow:"Créativité · Technologie · Simplicité",heroText:"Un univers d’applications conçues pour apprendre, créer et simplifier le quotidien. Découvrez nos outils et explorez leurs fonctionnalités.",discover:"Découvrir les applications ↗",knowMore:"En savoir plus",kicker:"Notre collection",appsTitle:"Nos applications",appsSub:"Des solutions pensées pour différents besoins.",tagKids:"Éducation · 3–12 ans",mcaDesc:"Une application ludique pour apprendre et pratiquer les mathématiques avec des exercices et des jeux adaptés aux enfants.",tagEngineering:"Génie civil",sectionDesc:"Un outil d’aide au calcul et au choix indicatif des sections et armatures en béton armé.",tagLanguages:"Langues · Enfants",kittyDesc:"Une application colorée pour accompagner les enfants dans la découverte et l’apprentissage des langues.",openApp:"Ouvrir l’application ↗",aboutKicker:"L’esprit IDEA",aboutTitle:"Des idées qui deviennent des outils.",aboutText:"IDEA STUDIO rassemble des applications pratiques et accessibles, développées avec une attention particulière à l’utilité, à la simplicité et à l’expérience utilisateur.",point1:"Simples à utiliser",point2:"Pensées pour le quotidien",point3:"Accessibles sur mobile",point4:"En évolution continue",contactTitle:"Restons en contact",contactText:"Une question ou une suggestion ? Contactez IDEA STUDIO par e-mail.",emailUs:"Nous contacter",emailNote:"Adresse e-mail à personnaliser avant publication.",rights:"Tous droits réservés."},
+en:{navApps:"Apps",navAbout:"About",navContact:"Contact",eyebrow:"Creativity · Technology · Simplicity",heroText:"A collection of apps designed to help people learn, create and make everyday tasks easier. Discover our tools and explore their features.",discover:"Explore the apps ↗",knowMore:"Learn more",kicker:"Our collection",appsTitle:"Our applications",appsSub:"Useful solutions for different needs.",tagKids:"Education · Ages 3–12",mcaDesc:"A fun way for children to learn and practise mathematics through age-appropriate exercises and games.",tagEngineering:"Civil engineering",sectionDesc:"An assistant for indicative reinforced-concrete section and reinforcement calculations.",tagLanguages:"Languages · Kids",kittyDesc:"A colorful app that helps children discover and learn languages.",openApp:"Open application ↗",aboutKicker:"The IDEA spirit",aboutTitle:"Ideas that become useful tools.",aboutText:"IDEA STUDIO brings together practical and accessible applications, with a focus on usefulness, simplicity and user experience.",point1:"Easy to use",point2:"Made for everyday life",point3:"Mobile friendly",point4:"Continuously evolving",contactTitle:"Get in touch",contactText:"Have a question or suggestion? Contact IDEA STUDIO by email.",emailUs:"Contact us",emailNote:"Customize the email address before publishing.",rights:"All rights reserved."},
+ar:{navApps:"التطبيقات",navAbout:"من نحن",navContact:"اتصل بنا",eyebrow:"الإبداع · التكنولوجيا · البساطة",heroText:"مجموعة من التطبيقات المصممة للتعلم والإبداع وتسهيل الحياة اليومية. اكتشف أدواتنا ومميزاتها.",discover:"اكتشف التطبيقات ↗",knowMore:"اعرف المزيد",kicker:"مجموعتنا",appsTitle:"تطبيقاتنا",appsSub:"حلول مفيدة لاحتياجات مختلفة.",tagKids:"تعليم · من 3 إلى 12 سنة",mcaDesc:"تطبيق ممتع يساعد الأطفال على تعلم الرياضيات والتدرب عليها من خلال تمارين وألعاب مناسبة لأعمارهم.",tagEngineering:"الهندسة المدنية",sectionDesc:"أداة مساعدة للحساب التقديري للمقاطع والتسليح في الخرسانة المسلحة.",tagLanguages:"اللغات · الأطفال",kittyDesc:"تطبيق ملون يساعد الأطفال على اكتشاف اللغات وتعلمها.",openApp:"افتح التطبيق ↗",aboutKicker:"روح IDEA",aboutTitle:"أفكار تتحول إلى أدوات.",aboutText:"يجمع IDEA STUDIO تطبيقات عملية وسهلة الاستخدام، مع التركيز على الفائدة والبساطة وتجربة المستخدم.",point1:"سهلة الاستخدام",point2:"للحياة اليومية",point3:"متوافقة مع الهاتف",point4:"تتطور باستمرار",contactTitle:"ابقَ على تواصل",contactText:"هل لديك سؤال أو اقتراح؟ تواصل مع IDEA STUDIO عبر البريد الإلكتروني.",emailUs:"اتصل بنا",emailNote:"يرجى تخصيص عنوان البريد الإلكتروني قبل النشر.",rights:"جميع الحقوق محفوظة."}
 };
-function setLang(l){const d=words[l]||words.fr;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i]").forEach(el=>{const k=el.dataset.i;if(d[k])el.textContent=d[k]});document.querySelectorAll("[data-html]").forEach(el=>{const k=el.dataset.html;if(d[k])el.innerHTML=d[k]});document.getElementById("lang").value=l;localStorage.setItem("idea_studio_lang",l)}
-document.getElementById("lang").addEventListener("change",e=>setLang(e.target.value));setLang(localStorage.getItem("idea_studio_lang")||"fr");
+const language=document.getElementById("language");
+language.addEventListener("change",()=>{const lang=language.value;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.textContent=translations[lang][key]})});
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
